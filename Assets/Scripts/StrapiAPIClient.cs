@@ -9,6 +9,7 @@ public class StrapiAPIClient : MonoBehaviour
     [SerializeField] private string strapiBaseURL = "http://localhost:1337";
     [SerializeField] private string apiEndpoint = "/api/edrex-artworks";
     [SerializeField] private string populateQuery = "?populate=*";
+    [SerializeField] private ProjectConfig config;
     
     [Header("Debug")]
     [SerializeField] private bool logResponse = true;
@@ -23,9 +24,17 @@ public class StrapiAPIClient : MonoBehaviour
     
     void Start()
     {
-        // Automatically fetch data on start (you can remove this if you want manual control)
-        FetchArtworks();
+        if(config == null)
+        {
+            Debug.LogError("ProjectConfig is not assigned");
+            return;
+        }
 
+        if(config.autoFetchOnStart)
+        {
+            FetchArtworks();
+        }
+        // Test after a delay (give it time to fetch)
         StartCoroutine(TestAfterDelay());
     }
     
@@ -42,7 +51,12 @@ public class StrapiAPIClient : MonoBehaviour
     /// </summary>
     private IEnumerator FetchArtworksCoroutine()
     {
-        string fullURL = strapiBaseURL + apiEndpoint + populateQuery;
+        string fullURL = config.GetFullAPIURL();
+
+        if (config.enableDebugLogs)
+        {
+            Debug.Log($"Feching artworks from: {fullURL}");
+        }
         
         if (logResponse)
         {
@@ -173,7 +187,6 @@ public class StrapiAPIClient : MonoBehaviour
         string fullURL = GetImageURL(sorted[0].Images[0].url);
         Debug.Log($"Full image URL: {fullURL}");
     }
+
     }   
 }
-
-
