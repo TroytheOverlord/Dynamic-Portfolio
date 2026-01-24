@@ -61,10 +61,10 @@ This system creates a dynamic, data-driven portfolio experience where:
    cd Dynamic-Portfolio
    ```
 
-2. **Set up Strapi (included in `/Strapi` folder):**
+2. **Set up Strapi:**
    ```bash
-   cd Strapi
-   npm install
+   cd my-strapi-project
+   npm install              
    npm run develop
    ```
    - Strapi will open at `http://localhost:1337/admin`
@@ -128,14 +128,16 @@ Dynamic-Portfolio/
 │   │   └── SectionPrefab.prefab       # Section template
 │   └── Editor/
 │       └── BuildScript.cs             # Automated build tools
-├── Builds/
-│   └── WebGL/                         # WebGL builds (not in git)
-├── Strapi/                            # Strapi CMS project
 ├── Documentation/
-│   ├── ARCHITECTURE.md                # System architecture
-│   ├── SETUP_GUIDE.md                 # Detailed setup instructions
-│   └── API_DOCUMENTATION.md           # Strapi API reference
-└── README.md                          # This file
+│   ├── SETUP_GUIDE.md                 # Setup instructions
+│   ├── CLIENT_GUIDE.md                # User guide
+│   ├── ARCHITECTURE.md                # System design
+│   └── TROUBLESHOOTING.md             # Common issues
+├── my-strapi-project/                 # Strapi CMS
+├── Packages/
+├── ProjectSettings/
+├── README.md
+└── .gitignore
 ```
 
 ---
@@ -305,24 +307,10 @@ See `Documentation/TROUBLESHOOTING.md` for more issues.
 
 Comprehensive documentation available in `/Documentation`:
 
-- **SETUP_GUIDE.md** - Detailed setup instructions
-- **ARCHITECTURE.md** - System design and data flow
-- **API_DOCUMENTATION.md** - Strapi API reference
-- **DEPLOYMENT.md** - Production deployment guide
-- **TROUBLESHOOTING.md** - Common issues and solutions
-
----
-
-## 🎓 Learning Resources
-
-This project demonstrates:
-- Unity WebGL development
-- REST API integration
-- Headless CMS usage
-- Async programming (coroutines)
-- Event-driven architecture
-- Procedural content generation
-- Cross-platform deployment
+- **[SETUP_GUIDE.md](Documentation/SETUP_GUIDE.md)** - Detailed setup instructions
+- **[CLIENT_GUIDE.md](Documentation/CLIENT_GUIDE.md)** - Non-technical user guide
+- **[ARCHITECTURE.md](Documentation/ARCHITECTURE.md)** - System design and data flow
+- **[TROUBLESHOOTING.md](Documentation/TROUBLESHOOTING.md)** - Common issues and solutions
 
 ---
 
