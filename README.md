@@ -15,11 +15,9 @@ This system creates a dynamic, data-driven portfolio experience where:
 - Unity WebGL build fetches and displays artworks at runtime
 - New artworks appear automatically without rebuilding
 - Professional gallery-style layout with camera controls
-
-**Client:** Edrex Fontanilla  
+ 
 **Developer:** Colin Peynado  
 **Completion Date:** January 20, 2026  
-**Timeline:** Completed in 12 days (2 days ahead of schedule)
 
 ---
 
@@ -33,7 +31,7 @@ This system creates a dynamic, data-driven portfolio experience where:
 - ✅ **Automatic Layout Scaling** - Grid expands/contracts with content
 
 ### User Experience
-- ✅ **Gallery Aesthetic** - Clean white background with professional spacing
+- ✅ **Gallery Aesthetic** - Clean grey background with professional spacing
 - ✅ **Camera Navigation** - WASD/Arrow keys to pan, scroll to zoom
 - ✅ **Metadata Display** - Shows title, description, tags, year, medium
 - ✅ **Responsive Layout** - Adapts to any number of artworks
@@ -185,7 +183,7 @@ Dynamic-Portfolio/
 
 ## 🎥 Video Demo
 
-[Link to demo video will be here]
+https://youtu.be/HiwhXDgdBQg
 
 Demo includes:
 - Navigating the Strapi admin panel
