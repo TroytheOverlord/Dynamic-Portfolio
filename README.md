@@ -322,7 +322,7 @@ All rights reserved by the client unless otherwise specified in the contract.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **Client:** Edrex Fontanilla - Project vision and requirements
 - **Developer:** Colin Peynado - System design and implementation
@@ -335,7 +335,7 @@ All rights reserved by the client unless otherwise specified in the contract.
 
 **Developer:** Colin Peynado  
 **Client:** Edrex Fontanilla  
-**Project Repository:** [GitHub Link]
+**Project Repository:** https://github.com/TroytheOverlord/Dynamic-Portfolio
 
 For questions or support, please open an issue on GitHub.
 
@@ -346,10 +346,9 @@ For questions or support, please open an issue on GitHub.
 - **Development Time:** 12 days
 - **Lines of Code:** ~1200+ C#
 - **Scripts Created:** 8+
-- **Commits:** [Will update after pushing]
 - **Features Delivered:** 15+
 - **Documentation Pages:** 5+
 
 ---
 
-**Built with ❤️ using Unity and Strapi**
+**Built using Unity and Strapi**
